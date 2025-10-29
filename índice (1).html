@@ -1,0 +1,36 @@
+1. index.html
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha SPA Interativa</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>Minha Aplicação Web</h1>
+        <nav>
+            <button data-route="home">Home</button>
+            <button data-route="about">Sobre</button>
+            <button data-route="contact">Contato</button>
+        </nav>
+    </header>
+
+    <main id="app-content">
+        <!-- O conteúdo da aplicação será carregado aqui -->
+        <p>Carregando...</p>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Sua Empresa</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/templates.js"></script>
+    <script src="js/domManipulation.js"></script>
+    <script src="js/formValidation.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
